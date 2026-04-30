@@ -1,2 +1,2 @@
-# 2d_cell_art
-makes stuff that looks like a running silicon chip
+# 2d_cellart
+python scripts for making 2d cellular automita art
